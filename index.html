@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tidings Brief – Help &amp; Support</title><link rel="stylesheet" href="style.css"></head>
+<body>
+<header><img src="icon.png" alt=""><div><h1>Tidings Brief</h1><p class="tagline">A daily brief you can finish.</p></div></header>
+<p><a href="#zh" lang="zh-Hans">简体中文</a></p>
+
+<p>Tidings Brief is a daily news brief for iPhone that fits the time you have. It reads the news sources you choose, groups reports about the same event into one story, and stops when your reading time is used. Tap any word in an English article to see what it means in that sentence. There’s no account to set up.</p>
+
+<h2>Contact</h2>
+<p>Email <a href="mailto:support@noahyao.me">support@noahyao.me</a>. Please include your iPhone model, iOS version and Tidings version (Settings → About → Version) and, for a problem with a source, its web address. Never send an API key. You don’t need to send your interests or settings file unless you want to.</p>
+
+<h2>Sources and feeds</h2>
+<p><b>Adding a source.</b> Go to Settings → Sources → Add Source. Under In Your Own Words, name what you want to read, for example “Hacker News, The Verge and @simonwillison.net on Bluesky”, and tap Find Sources; Tidings checks each source before offering it. Or paste the address of a news site, blog, YouTube channel or feed and tap Find Feeds.</p>
+<p><b>Official APIs and subscription feeds.</b> Add Source → Official APIs and Subscription Feeds adds DEV, Hacker News, Bluesky accounts and Mastodon, and a private feed from a subscription you pay for (Add a Private Feed). Private addresses and access tokens are kept in the iPhone’s Keychain.</p>
+<p><b>A source shows a problem or no new stories.</b></p>
+<ul>
+<li>Open the source in Settings → Sources to see its status and last error, and check that it is Enabled.</li>
+<li>Tidings connects to websites over HTTPS only. A site that’s available only over plain HTTP can’t be loaded.</li>
+<li>After a failure, Tidings waits before trying that source again (from 15 minutes up to a day), so one broken site doesn’t slow everything down. Pulling down on Today checks your sources again now, apart from any that asked apps to wait.</li>
+</ul>
+<p><b>Articles show only a summary.</b> Some sites block apps from downloading articles, need a subscription or build their pages with scripts. Tidings then shows the text from the feed and a link to the original. In the source’s settings you can choose Fetch full article, Feed text only, or Headline and link.</p>
+<p><b>Stories in other languages are missing.</b> Tidings shows English stories unless you change Settings → Languages. There, Other languages can hide stories in other languages, translate them on your iPhone, or show them anyway, and For You can accept different languages from Top Stories.</p>
+<p><b>The brief is short, or says Nothing Big Today.</b> Tidings doesn’t pad your brief. Stories below the minimum score aren’t used to fill time, so on quiet days the brief is shorter. You can change your reading time and the brief’s sections in Settings → Daily Reading.</p>
+<p><b>A story I expected isn’t there.</b> Check Settings → Muted Words: stories that mention a muted word are never shown. Names in your Watchlist always count as relevant. Settings → Rebuild Today’s Brief rebuilds today’s brief after you change your interests.</p>
+
+<h2>Summaries and ranking</h2>
+<p>Settings → Summaries &amp; Ranking sets how stories are rated against your interests, summarised, and how words are explained:</p>
+<ul>
+<li><b>On-Device AI</b> uses Apple Intelligence on your iPhone. If the status says Not supported on this iPhone, Turned off in Settings, Downloading or Unavailable, Tidings uses Basic until the model is ready. To use it, turn on Apple Intelligence in the iPhone’s Settings and wait for the model to download.</li>
+<li><b>Basic</b> matches keywords, uses each article’s opening sentence and explains words with the built-in dictionary.</li>
+<li><b>Claude (Your API Key)</b>: paste your Anthropic API key, tap Save Key and choose a model. Anthropic bills your account.</li>
+<li><b>OpenAI-Compatible (Your API Key)</b>: enter the server’s address, such as <code>https://api.openai.com/v1</code>, OpenRouter, or Ollama or LM Studio on your Mac (<code>http://192.168.1.20:11434/v1</code>), save a key if the server needs one, and choose one of its models. Thinking Off is the fastest. The first time Tidings reaches a server on your own network, iOS asks for permission to use the local network.</li>
+</ul>
+<p>With Claude or an OpenAI-compatible server, the text Tidings works on goes from your iPhone to that service with your key; the <a href="privacy.html">Privacy Policy</a> lists exactly what. Text from a private source stays on your iPhone unless you turn on Send text to your AI service in that source’s settings. If the service can’t answer, Tidings uses Basic.</p>
+<p>Tidings rates and summarises a limited number of stories per refresh (Settings → Advanced → Stories rated per refresh), so new summaries can take a few refreshes to fill in. Background refreshes during the day only download news; rating and summaries happen when you open the app, or in the background while your iPhone is charging.</p>
+
+<h2>Learning English</h2>
+<p><b>Tap a word</b> in an English article to see what it means in that sentence, explained in English, with its pronunciation and a speaker button. Details shows more, and Add to Word List saves the word with its sentence. If the AI can’t explain it, the card shows the meaning from the built-in dictionary, and Look Up opens the iPhone’s dictionary.</p>
+<p><b>Underlined words</b> are a few words above your level that Tidings picked in each article. Set your level and how many words to pick in Settings → English Learning.</p>
+<p><b>Words</b> lists your saved words. Review brings each one back just before you’re likely to forget it; the Word Review widget lets you review from the Home Screen.</p>
+<p><b>Show Translation</b> in the reader shows the article with a translation, made on your iPhone. Choose the language in Settings → Languages → Translate articles into; the first time, iOS may ask to download it. Word meanings stay in English.</p>
+
+<h2>The settings file on your Mac</h2>
+<p>With iCloud Drive on for Tidings, Tidings keeps <code>Tidings Settings.json</code> in iCloud Drive › Tidings. Edit it on your Mac, for example to set Claude or an OpenAI-compatible server. Tidings reads it each time it opens or comes back to the screen, and Settings → Settings File → Read Now reads it at once. An API key in <code>claudeAPIKey</code> or <code>openAIAPIKey</code> is saved to the iPhone’s Keychain; the file itself still holds it, so delete the key from the file afterwards if you’d rather not keep it in iCloud Drive. If the file has a mistake, Settings → Settings File names the setting and nothing changes. If you deleted the file, tap Create Settings File.</p>
+
+<h2>Reading time and progress</h2>
+<p>Reading time counts only while Tidings is open, the article is on screen, and you’ve scrolled or touched it recently (60 seconds by default), so leaving an article open doesn’t add minutes. With Learn my reading speed on (Settings → Daily Reading → Reading Speed), each finished article adjusts the time estimates a little.</p>
+
+<h2>Background refresh and widgets</h2>
+<p>iOS decides when apps refresh in the background, based on things like how often you use the app, battery and network. If the brief isn’t fresh when you open Tidings, check that Background App Refresh is on for Tidings in the iPhone’s Settings → General → Background App Refresh. Opening Tidings refreshes the sources that are due.</p>
+<p>The Today’s Reading widget shows your progress, streak and next headlines, on the Home Screen and the Lock Screen; tapping a headline opens that story. The Word Review widget shows a word to review, with buttons to answer.</p>
+
+<h2>Your data and exports</h2>
+<ul>
+<li>Tidings has no account and no server of its own, and the developer doesn’t collect your data. See the <a href="privacy.html">Privacy Policy</a>.</li>
+<li><b>Export:</b> Settings → Export Settings saves your settings, including your interests, watchlist and muted words, as a file (never your API keys). Settings → Sources → Export OPML saves your list of sources. Keep these files private if they contain things you’d rather not share.</li>
+<li><b>Import:</b> Import Settings and Import OPML read a file you choose. Importing settings replaces your current settings after you confirm.</li>
+<li><b>New iPhone:</b> restoring from an iCloud or computer backup brings Tidings’ data with it, except API keys and private-feed addresses and tokens, which stay with the old iPhone: enter them again. Without a backup, export your settings and sources and import them on the new iPhone; reading history and saved words aren’t in these files.</li>
+<li><b>Start over:</b> Settings → Advanced → Reset All Settings restores the default settings. Articles older than Settings → Advanced → Keep articles for (14 days unless you change it) are removed automatically. Deleting the app removes what it stored on the iPhone; remove your API keys first, and delete the settings file in iCloud Drive if you no longer want it.</li>
+</ul>
+
+<p><a href="privacy.html">Privacy Policy</a></p>
+
+<hr>
+
+<section id="zh" lang="zh-Hans">
+<h1>Tidings Brief 支持</h1>
+<p class="tagline">读得完的每日简报。</p>
+
+<p>Tidings Brief 是一份按你的可用时间编排的 iPhone 每日新闻简报：它读取你选择的新闻来源，把同一件事的报道归为一个事件，读完你设定的时间就停止。在英文文章里点任意单词，就能看到它在这句话里的意思。不需要注册账号。</p>
+
+<h2>联系方式</h2>
+<p>发邮件到 <a href="mailto:support@noahyao.me">support@noahyao.me</a>。请写明 iPhone 型号、iOS 版本和 Tidings 版本（“设置”→“关于”→“版本”）；如果是某个来源的问题，请附上它的网址。不要发送 API 密钥。除非你愿意，不需要发送你的兴趣或设置文件。</p>
+
+<h2>来源与 Feed</h2>
+<p><b>添加来源</b>：“设置”→“来源”→“添加来源”。在“用你自己的话”里写下想看的内容，例如“Hacker News、The Verge，还有 Bluesky 上的 @simonwillison.net”，点“查找来源”；Tidings 会先核对每个来源再列出来。也可以粘贴新闻网站、博客、YouTube 频道或 Feed 的地址，点“查找 Feed”。</p>
+<p><b>官方 API 与订阅 Feed</b>：“添加来源”→“官方 API 与订阅 Feed”可以添加 DEV、Hacker News、Bluesky 账号和 Mastodon，以及你付费订阅的私有 Feed（“添加私有 Feed”）。私有地址和访问令牌保存在 iPhone 的钥匙串中。</p>
+<p><b>来源显示“有问题”或没有新内容</b>：</p>
+<ul>
+<li>在“设置”→“来源”中打开该来源，查看状态和最近的错误，并确认它已“启用”。</li>
+<li>Tidings 只通过 HTTPS 连接网站，只支持 HTTP 的网站无法加载。</li>
+<li>失败后，Tidings 会等一段时间（15 分钟到 1 天）再试这个来源，以免一个坏掉的网站拖慢整体刷新。在“今日”页下拉会立即重新检查来源，要求 App 等待的来源除外。</li>
+</ul>
+<p><b>文章只显示摘要</b>：有些网站禁止 App 下载文章、需要订阅，或者页面靠脚本生成。这时 Tidings 显示 Feed 中的文字和原文链接。在来源设置里可以选择“抓取全文”“仅用 Feed 内容”或“仅标题和链接”。</p>
+<p><b>看不到其他语言的内容</b>：除非在“设置”→“语言”中修改，Tidings 只显示英文内容。在那里，“其他语言”可以隐藏、在 iPhone 上翻译或照常显示其他语言的内容，“为你”也可以接受与“要闻”不同的语言。</p>
+<p><b>简报很短，或显示“今天没大事”</b>：Tidings 不会凑数。低于最低分数的内容不会用来填满时间，所以新闻少的日子简报就短一些。阅读时间和简报构成可以在“设置”→“每日阅读”中调整。</p>
+<p><b>想看的事件没有出现</b>：检查“设置”→“屏蔽词”，提到屏蔽词的事件不会显示；“观察名单”里的名字总会被视为相关。修改兴趣后，可以用“设置”→“重新生成今日简报”。</p>
+
+<h2>摘要与排序</h2>
+<p>“设置”→“摘要与排序”决定如何按你的兴趣为事件打分、写摘要和解释单词：</p>
+<ul>
+<li><b>设备端 AI</b> 使用你 iPhone 上的 Apple 智能。状态显示“这台 iPhone 不支持”“已在‘设置’中关闭”“正在下载”或“不可用”时，Tidings 会先用基础方式，模型就绪后自动切回。要使用设备端 AI，请在 iPhone 的“设置”中打开 Apple 智能，并等待模型下载完成。</li>
+<li><b>基础</b>方式匹配关键词、使用文章开头的句子，并用内置词典解释单词。</li>
+<li><b>Claude（自备 API 密钥）</b>：粘贴你的 Anthropic API 密钥，点“保存密钥”，再选择模型。费用由 Anthropic 向你的账户收取。</li>
+<li><b>OpenAI 兼容接口（自备 API 密钥）</b>：填写服务器地址，例如 <code>https://api.openai.com/v1</code>、OpenRouter，或你 Mac 上的 Ollama、LM Studio（<code>http://192.168.1.20:11434/v1</code>）；服务器需要时保存密钥，再从它的模型中选一个。“思考”选“关闭”最快。Tidings 第一次连接你所在网络中的服务器时，iOS 会请求使用本地网络的权限。</li>
+</ul>
+<p>选择 Claude 或 OpenAI 兼容服务器时，Tidings 处理的文字会用你的密钥从你的 iPhone 发送给该服务，具体内容见<a href="privacy.html#zh">隐私政策</a>。私有来源的文字会留在你的 iPhone 上，除非你在该来源的设置中打开“把文字发送给你的 AI 服务”。服务无法回答时，Tidings 会改用基础方式。</p>
+<p>每次刷新只为有限数量的事件打分和写摘要（“设置”→“高级”→“每次刷新评分的事件数”），新的摘要可能要刷新几次才会补齐。白天的后台刷新只下载新闻；打分和摘要在你打开 App 时进行，或在 iPhone 充电时于后台进行。</p>
+
+<h2>学英语</h2>
+<p><b>点单词</b>：在英文文章里点一个词，就能看到它在这句话里的英文释义、音标和朗读按钮。“详情”显示更多内容，“加入生词本”会把这个词连同句子一起保存。AI 解释不了时，卡片会显示内置词典的释义，“查询”会打开 iPhone 自带的词典。</p>
+<p><b>带下划线的词</b>是 Tidings 在每篇文章中挑出的几个高于你水平的词。可以在“设置”→“英语学习”中设置你的水平和每篇推荐词数。</p>
+<p><b>生词</b>页列出你保存的词。“复习”会在你快要忘记之前让每个词再出现一次；“生词复习”小组件可以在主屏幕上复习。</p>
+<p><b>显示译文</b>：阅读器中的“显示译文”会在你的 iPhone 上翻译整篇文章，与原文对照显示。翻译成哪种语言在“设置”→“语言”→“文章翻译成”中选择；第一次使用时，iOS 可能会提示下载语言。单词释义始终是英文。</p>
+
+<h2>在 Mac 上改设置文件</h2>
+<p>为 Tidings 打开 iCloud 云盘后，Tidings 会在 iCloud 云盘 › Tidings 中放一个 <code>Tidings Settings.json</code>。你可以在 Mac 上编辑它，例如设置 Claude 或 OpenAI 兼容服务器。Tidings 每次打开或回到前台时读取它，“设置”→“设置文件”→“立即读取”会马上读取。写在 <code>claudeAPIKey</code> 或 <code>openAIAPIKey</code> 里的 API 密钥会存进 iPhone 的钥匙串；文件里仍保留着它，如果你不想把它留在 iCloud 云盘中，之后可以从文件里删掉。文件有错误时，“设置”→“设置文件”会指出是哪个设置，其他设置不受影响。如果你删除了文件，点“创建设置文件”即可重新创建。</p>
+
+<h2>阅读时间与进度</h2>
+<p>只有在 Tidings 打开、文章显示在屏幕上，并且你最近（默认 60 秒内）滚动或触碰过时，才计入阅读时间，所以只把文章开着不会增加分钟数。打开“学习我的阅读速度”（“设置”→“每日阅读”→“阅读速度”）后，每读完一篇，时间估计都会稍作调整。</p>
+
+<h2>后台刷新与小组件</h2>
+<p>iOS 会根据你使用 App 的频率、电量和网络等因素决定何时在后台刷新。如果打开 Tidings 时简报不够新，请确认 iPhone 的“设置”→“通用”→“后台 App 刷新”中 Tidings 已打开。打开 Tidings 时会刷新到期的来源。</p>
+<p>“今日阅读”小组件可以放在主屏幕和锁定屏幕上，显示进度、连续天数和接下来的头条，点头条会打开对应事件。“生词复习”小组件显示一个要复习的词，可以直接用按钮作答。</p>
+
+<h2>你的数据与导出</h2>
+<ul>
+<li>Tidings 没有账号，也没有自己的服务器，开发者不收集你的数据。详见<a href="privacy.html#zh">隐私政策</a>。</li>
+<li><b>导出</b>：“设置”→“导出设置”把你的设置（包括兴趣、观察名单和屏蔽词，但从不包括 API 密钥）存成文件；“设置”→“来源”→“导出 OPML”保存来源列表。如果其中有你不想公开的内容，请妥善保管这些文件。</li>
+<li><b>导入</b>：“导入设置”和“导入 OPML”读取你选择的文件；导入设置会在你确认后替换当前设置。</li>
+<li><b>换新 iPhone</b>：从 iCloud 或电脑备份恢复时，Tidings 的数据会一起恢复，但 API 密钥以及私有 Feed 的地址和令牌会留在旧 iPhone 上，需要重新填写。没有备份时，可以导出设置和来源，再在新 iPhone 上导入；阅读记录和生词不包含在这些文件中。</li>
+<li><b>从头开始</b>：“设置”→“高级”→“重置所有设置”恢复默认设置。早于“设置”→“高级”→“文章保留”天数（默认 14 天）的文章会自动删除。删除 App 会删除它保存在 iPhone 上的内容；请先移除 API 密钥，不再需要设置文件时也请在 iCloud 云盘中删除它。</li>
+</ul>
+
+<p><a href="privacy.html#zh">隐私政策</a></p>
+</section>
+</body></html>
