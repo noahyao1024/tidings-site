@@ -2,34 +2,52 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tidings Brief – Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<header><img src="icon.png" alt=""><div><h1>Tidings Brief Privacy Policy</h1><p class="tagline">Last updated November 22, 2026 · Tidings Brief 1.1 for iPhone</p></div></header>
+<header><img src="icon.png" alt=""><div><h1>Tidings Brief Privacy Policy</h1><p class="tagline">Last updated December 24, 2026 · Tidings Brief 1.1 for iPhone</p></div></header>
 <p><a href="#zh" lang="zh-Hans">简体中文</a></p>
 
-<p>Tidings Brief (“Tidings”) makes a daily news brief from the sources you choose and helps you learn English words as you read. This policy explains what happens to information in the app.</p>
+<p>Tidings Brief (“Tidings”) makes a daily news brief from the sources you choose, keeps the web articles you save to read, and helps you learn English words as you read. This policy explains what happens to information in the app. It describes the version released on the App Store; pre-release test builds can differ.</p>
 
 <h2>The short version</h2>
-<p>Tidings has no account, no server of its own, and no analytics, advertising or tracking. The developer doesn’t collect your personal data. Your sources, interests, reading history and saved words are stored on your iPhone, and your iPhone gets feeds and articles directly from the websites and services you follow. Only if you choose Claude or an OpenAI-compatible server for summaries and ranking does Tidings send article text, your interests and the words you look up, from your iPhone to the service you set up.</p>
+<p>Tidings has no account, no server of its own, and no analytics, advertising or tracking. The developer doesn’t collect your personal data. Your sources, interests, reading history, saved articles and saved words are stored on your iPhone, and your iPhone gets feeds, articles and the pages you save directly from the websites and services they come from. Only if you choose Claude or an OpenAI-compatible server for summaries and ranking does Tidings send article text, your interests and the words you look up, from your iPhone to the service you set up.</p>
 
 <h2>What the developer collects</h2>
 <p>Nothing. Tidings doesn’t send your interests, reading history, saved words, settings or anything you type to the developer, and the app contains no analytics, crash-reporting, advertising or tracking software from other companies. We don’t sell or share your information, because we never receive it.</p>
 <p>If you have turned on Share With App Developers in Settings → Privacy &amp; Security → Analytics &amp; Improvements, Apple may share crash data and statistics about how you use Tidings with the developer, in a form that doesn’t identify you. That is an Apple feature that you control; see <a href="https://support.apple.com/en-us/108971">Apple’s explanation</a>.</p>
 
 <h2>What stays on your iPhone</h2>
-<p>Tidings keeps the following in its own storage on your iPhone, which only the app and its widgets use:</p>
+<p>Tidings keeps the following in its own storage on your iPhone, which only the app, its widgets and its share extension use:</p>
 <ul>
 <li>the sources you follow, and the articles downloaded from them (text, picture addresses and captions, and translations if you use them);</li>
 <li>your interests, watchlist, muted words and other settings;</li>
 <li>your daily briefs, reading log (time read and stories finished each day), reading speed and which stories you have read;</li>
 <li>your saved words, with the sentence and article you found them in, their meanings and when to review them;</li>
+<li>the articles you saved from a link or by sharing (address, title, author, site, text, picture addresses and dates), where you stopped reading each one, and links you shared that haven’t been read yet;</li>
+<li>for X sources: when you agreed to X’s billing, Tidings’ own count of the posts read this month and what they cost, and the names of the authors of posts (by default, forgotten after 30 days without use);</li>
+<li>performance reports that iOS gives Tidings about itself, about once a day: launch time, hangs, memory, processor and disk use, and what the app was doing when it hung or crashed. They hold nothing about what you read, and by default are deleted after 90 days;</li>
 <li>a small summary for the widgets: today’s progress, your streak, the next headlines and the next word to review.</li>
 </ul>
-<p>API keys for Claude or an OpenAI-compatible server, and the addresses or access tokens of private feeds and Mastodon accounts, are kept in your iPhone’s Keychain. They aren’t synced through iCloud Keychain, don’t move to another iPhone with a backup, and are never put in Tidings’ settings, exports or logs.</p>
+<p>API keys for Claude or an OpenAI-compatible server, the addresses or access tokens of private feeds and Mastodon accounts, and your X API credentials (bearer token, client ID, and the tokens, user ID and username from signing in with X) are kept in your iPhone’s Keychain. They aren’t synced through iCloud Keychain, don’t move to another iPhone with a backup, and are never put in Tidings’ settings, exports or logs.</p>
 <p>Like other apps, Tidings may also keep cookies and cached responses that websites send, in the same storage.</p>
 
 <h2>What websites and services receive</h2>
 <p>To get the news, your iPhone contacts the sources you follow directly: feeds and article pages on news websites; the public APIs of DEV, Hacker News and Bluesky, or the Mastodon server you choose, for sources added from Official APIs; and the subscriber address you entered for a private feed. Pictures in an article load from the publisher’s servers when you open it. When you add a source, Tidings checks the website or account you named.</p>
 <p>These websites and services receive what any website receives from a visitor: your IP address, the address requested, the time, the app’s name (<code>Tidings/1.0</code>), and cookies they set earlier (pictures and private feeds are requested without cookies). Which articles Tidings downloads depends partly on your interests, so a website could infer something from which of its pages are requested. Each website’s own privacy policy applies.</p>
 <p>Open Original shows the article in Safari’s in-app browser, and Tidings can’t see what you do there. Links inside articles and Open Website open in your web browser. Privacy Policy and Support in Settings → About open these pages, which are hosted on GitHub Pages, in Safari’s in-app browser.</p>
+
+<h2>Articles you save</h2>
+<p>In Articles you can paste the link of a web page, or share a page to Tidings from Safari or another app. Tidings reads the article out of the page and keeps it on your iPhone until you delete it.</p>
+<ul>
+<li><b>A link you paste, or share from an app other than Safari.</b> Your iPhone requests the page from its website, which receives what any website receives from a visitor, as described above. If the link only forwards to another address, as short links do, Tidings follows it. Tidings doesn’t sign in anywhere and sends no account or key with these requests. A shared link that couldn’t be read is kept in Articles with the reason; if the website just couldn’t be reached, Tidings tries again when you next open it.</li>
+<li><b>A page you share from Safari.</b> Safari hands Tidings the page you are looking at, and Tidings reads that copy without contacting the website. If the copy can’t be read, Tidings keeps only the link and asks you to share the page again; it doesn’t fetch the page itself. Because the page may be one you can see only when signed in or as a subscriber, it is treated like a private source: its text isn’t sent to Claude or an OpenAI-compatible server unless you turn on Send text to your AI service for that article.</li>
+<li><b>Links to X and Reddit.</b> Tidings doesn’t request pages from X (x.com, twitter.com) or Reddit (reddit.com, redd.it) for a link you paste or share, including when another link forwards there. It tells you so and offers Open in Safari. A Reddit page you share from Safari is read from Safari’s copy, like any other page; posts on X aren’t read in Articles.</li>
+</ul>
+<p>Pictures in a saved article load from the servers that host them when you open it. Looking up a word in a saved article works as described under Summaries, ranking and help with words. Sharing to Tidings uses none of your keys and no AI service.</p>
+<p>Export to Books makes a book (an EPUB file) of one saved article on your iPhone and hands it to the app you pick in the share sheet, usually Apple Books. To put the pictures in the book, your iPhone downloads them from the servers that host them; these requests can carry cookies those servers set earlier.</p>
+
+<h2>X sources</h2>
+<p>X can be a source only through X’s official API, with access that you get from X yourself. Tidings makes no request to the X API until you have pasted your own X API credentials in Settings → Sources → Add Source → Official APIs and Subscription Feeds → X and agreed there to X’s pay-per-use billing.</p>
+<p>After that, your iPhone asks the X API (<code>api.x.com</code>) for the posts in the lists, accounts, Bookmarks or Home timeline you added as sources and for the names of their authors, sending your bearer token or sign-in token with each request and no cookies. X receives those requests and your IP address, and bills the posts read to your X developer account; Tidings counts them on your iPhone and stops at the monthly budget you set. Sign in with X, which only Bookmarks and Home need, opens X’s own sign-in page in a system window: you type your password to X, and Tidings never sees it. The developer receives none of this. X’s terms and privacy policy apply.</p>
+<p>Posts from X sources are treated as private: their text is sent to Claude or an OpenAI-compatible server only if you allow it in that source’s settings. Disconnect X removes your credentials from your iPhone and asks X to cancel the sign-in.</p>
 
 <h2>Summaries, ranking and help with words</h2>
 <p>You choose how this works in Settings → Summaries &amp; Ranking.</p>
@@ -43,11 +61,11 @@
 <li>a word you tap and the sentence it is in, to explain it;</li>
 <li>your English level and the language for summaries.</li>
 </ul>
-<p>With Claude, the requests go to Anthropic with your own API key. With OpenAI-compatible, they go to the server address you enter (OpenAI’s by default, another provider, or a computer of your own), with your key if you saved one. The developer receives none of it. That service’s own terms and privacy policy apply, and it may charge you for the requests. Text from a private feed or a signed-in Mastodon account is sent only if you turn on Send text to your AI service in that source’s settings. Your watchlist, muted words, reading history, saved words and list of sources aren’t sent. If the service can’t answer, Tidings uses Basic instead. To stop sending text, choose On-Device AI or Basic, or turn the setting off for a private source; Remove Key deletes your key from the iPhone.</p>
+<p>With Claude, the requests go to Anthropic with your own API key. With OpenAI-compatible, they go to the server address you enter (OpenAI’s by default, another provider, or a computer of your own), with your key if you saved one. The developer receives none of it. That service’s own terms and privacy policy apply, and it may charge you for the requests. Text from a private feed, a signed-in Mastodon account or an X source is sent only if you turn on Send text to your AI service in that source’s settings, and text from a page you shared from Safari only if you turn it on for that article. Your watchlist, muted words, reading history, saved words and list of sources aren’t sent. If the service can’t answer, Tidings uses Basic instead. To stop sending text, choose On-Device AI or Basic, or turn the setting off for a private source or a saved article; Remove Key deletes your key from the iPhone.</p>
 <p>Stories are rated and summarised when Tidings refreshes while it is open, and may also be in the background while your iPhone is charging. Words are explained and picked when you read.</p>
 
 <h2>Translation, pronunciation and dictionaries</h2>
-<p>Show Translation in the reader, and Translate under Settings → Languages → Other languages, use Apple’s Translation framework on your iPhone; iOS may ask to download a language the first time you use Show Translation. Words are spoken with the iPhone’s built-in voices. Pronunciations (IPA) and dictionary meanings come from dictionaries built into the app, and Look Up opens the iPhone’s own dictionary. None of these send your text to the developer.</p>
+<p>Translate, under Settings → Languages → Other languages, uses Apple’s Translation framework on your iPhone, with the languages already downloaded to it. Words are spoken with the iPhone’s built-in voices. Pronunciations (IPA) and dictionary meanings come from dictionaries built into the app, and Look Up opens the iPhone’s own dictionary. None of these send your text to the developer.</p>
 
 <h2>The settings file in iCloud Drive</h2>
 <p>If iCloud Drive is on for Tidings, Tidings keeps a settings file, <code>Tidings Settings.json</code>, in iCloud Drive › Tidings, so that you can change settings on a Mac. The first time, Tidings puts a starter file there with your Summaries &amp; Ranking settings (such as the method, model and server address) and two empty fields for API keys, and it reads the file each time it opens. The file is stored by Apple in your own iCloud account, under Apple’s iCloud terms; the developer can’t access it.</p>
@@ -55,7 +73,7 @@
 <p>Apart from this file, Tidings 1.1 doesn’t store anything in iCloud: your sources, reading history and saved words aren’t synced. iCloud Backup, if you use it, is separate; see below.</p>
 
 <h2>Sharing and exports</h2>
-<p>Some things leave your iPhone only when you choose to send them: sharing an article’s link; Export Settings, a file with all your settings, including your interests, watchlist, muted words and Summaries &amp; Ranking settings, and empty key fields (never your keys); and Export OPML, the names, addresses and settings of your sources (private and API sources are left out). They go where you send them, and the policies of those apps or services apply. Import Settings and Import OPML only read the file you choose; API keys in an imported settings file are saved in your Keychain.</p>
+<p>Some things leave your iPhone only when you choose to send them: sharing an article’s link; Export to Books, a book made from one saved article (its title, author, site, date, text, pictures and address); Export Settings, a file with all your settings, including your interests, watchlist, muted words and Summaries &amp; Ranking settings, and empty key fields (never your keys); Export OPML, the names, addresses and settings of your sources (private and API sources are left out); and Export Performance Reports in Settings → Advanced, a file with the performance reports kept on your iPhone, the app’s version, your iPhone model and its iOS version. They go where you send them, and the policies of those apps or services apply. Import Settings and Import OPML only read the file you choose; API keys in an imported settings file are saved in your Keychain.</p>
 
 <h2>Widgets</h2>
 <p>The Today’s Reading and Word Review widgets show the summary Tidings saves for them on your iPhone and don’t connect to the internet. The buttons on Word Review update your review progress on your iPhone.</p>
@@ -63,7 +81,10 @@
 <h2>How long data is kept, and deleting it</h2>
 <ul>
 <li>Articles are deleted automatically after the period in Settings → Advanced → Keep articles for (14 days unless you change it). Deleting a source deletes its articles and the address or token saved for it.</li>
+<li>Saved articles stay until you delete them: swipe an article in Articles. A shared link that hasn’t been read is removed once it is read, or when you swipe it away.</li>
 <li>You can delete saved words in Words, and remove an API key with Remove Key in Settings → Summaries &amp; Ranking.</li>
+<li>Disconnect X, in the X settings, removes your X credentials and your agreement to X’s billing from your iPhone.</li>
+<li>Performance reports are deleted after 90 days by default. They aren’t included in backups.</li>
 <li>Settings → Advanced → Reset All Settings restores the default settings, including your interests, watchlist and muted words. It keeps your sources, reading history, saved words and keys.</li>
 <li>Deleting Tidings from your iPhone removes the data it stored there. iOS can keep Keychain items after an app is deleted, so remove your keys first if you want them gone. The settings file stays in iCloud Drive until you delete it there, for example in the Files app.</li>
 <li>Your iPhone’s iCloud or computer backups include Tidings’ data, as they do for other apps, until those backups are replaced or deleted. Files you exported stay wherever you saved or sent them.</li>
@@ -84,33 +105,51 @@
 
 <section id="zh" lang="zh-Hans">
 <h1>Tidings Brief 隐私政策</h1>
-<p class="tagline">最后更新：2026 年 11 月 22 日 · 适用于 iPhone 版 Tidings Brief 1.1</p>
+<p class="tagline">最后更新：2026 年 12 月 24 日 · 适用于 iPhone 版 Tidings Brief 1.1</p>
 
-<p>Tidings Brief（下称“Tidings”）用你选择的来源编排每日新闻简报，并在阅读时帮你学习英语单词。本政策说明 App 中的信息如何处理。</p>
+<p>Tidings Brief（下称“Tidings”）用你选择的来源编排每日新闻简报，保存你存下来要读的网页文章，并在阅读时帮你学习英语单词。本政策说明 App 中的信息如何处理，说的是在 App Store 发布的版本；发布前的测试版本可能有所不同。</p>
 
 <h2>简而言之</h2>
-<p>Tidings 没有账号、没有自己的服务器，也没有统计、广告或追踪。开发者不收集你的个人数据。你的来源、兴趣、阅读记录和生词保存在你的 iPhone 上，Feed 和文章由你的 iPhone 直接从你关注的网站和服务获取。只有当你为摘要与排序选择 Claude 或 OpenAI 兼容服务器时，Tidings 才会从你的 iPhone 把文章文字、你的兴趣和你查询的单词发送给你设置的服务。</p>
+<p>Tidings 没有账号、没有自己的服务器，也没有统计、广告或追踪。开发者不收集你的个人数据。你的来源、兴趣、阅读记录、存下的文章和生词保存在你的 iPhone 上，Feed、文章和你存下的网页由你的 iPhone 直接从它们所在的网站和服务获取。只有当你为摘要与排序选择 Claude 或 OpenAI 兼容服务器时，Tidings 才会从你的 iPhone 把文章文字、你的兴趣和你查询的单词发送给你设置的服务。</p>
 
 <h2>开发者收集什么</h2>
 <p>什么都不收集。Tidings 不会把你的兴趣、阅读记录、生词、设置或你输入的任何内容发送给开发者，App 中也没有其他公司的统计、崩溃上报、广告或追踪软件。我们不会出售或共享你的信息，因为我们从未收到这些信息。</p>
 <p>如果你在“设置”→“隐私与安全性”→“分析与改进”中打开了“与 App 开发者共享”，Apple 可能会以无法识别你身份的形式，把 Tidings 的崩溃数据和使用统计提供给开发者。这是 Apple 的功能，由你控制，详见 <a href="https://support.apple.com/zh-cn/108971">Apple 的说明</a>。</p>
 
 <h2>留在你 iPhone 上的数据</h2>
-<p>Tidings 在 iPhone 上自己的存储空间里保存以下内容，只有 App 和它的小组件使用：</p>
+<p>Tidings 在 iPhone 上自己的存储空间里保存以下内容，只有 App、它的小组件和分享扩展使用：</p>
 <ul>
 <li>你关注的来源，以及从中下载的文章（文字、图片地址和图注，使用翻译时还有译文）；</li>
 <li>你的兴趣、观察名单、屏蔽词和其他设置；</li>
 <li>你的每日简报、阅读记录（每天的阅读时间和读完的篇数）、阅读速度，以及哪些事件已读；</li>
 <li>你的生词，连同它所在的句子和文章、释义和复习时间；</li>
+<li>你通过链接或分享存下的文章（地址、标题、作者、网站、正文、图片地址和日期）、每篇读到的位置，以及已经分享、还没读出的链接；</li>
+<li>X 来源的记录：你同意 X 计费的时间、Tidings 统计的本月已计费帖子数和费用，以及帖子作者的名字（默认 30 天没用到就删除）；</li>
+<li>iOS 大约每天交给 Tidings 的、关于它自己的性能报告：启动时间、卡顿、内存、处理器和磁盘的使用情况，以及卡住或崩溃时 App 正在做什么。其中没有你读的内容，默认 90 天后删除；</li>
 <li>给小组件用的简要信息：今日进度、连续天数、接下来的头条和下一个要复习的词。</li>
 </ul>
-<p>Claude 或 OpenAI 兼容服务器的 API 密钥，以及私有 Feed 的地址和 Mastodon 账号的访问令牌，保存在你 iPhone 的钥匙串中。它们不会通过 iCloud 钥匙串同步，不会随备份转移到另一台 iPhone，也从不写进 Tidings 的设置、导出文件或日志。</p>
+<p>Claude 或 OpenAI 兼容服务器的 API 密钥、私有 Feed 的地址和 Mastodon 账号的访问令牌，以及你的 X API 凭据（Bearer Token、Client ID，以及用 X 登录后得到的令牌、用户编号和用户名），保存在你 iPhone 的钥匙串中。它们不会通过 iCloud 钥匙串同步，不会随备份转移到另一台 iPhone，也从不写进 Tidings 的设置、导出文件或日志。</p>
 <p>和其他 App 一样，Tidings 也可能在同一存储空间里保留网站发送的 Cookie 和缓存。</p>
 
 <h2>网站和服务会收到什么</h2>
 <p>为了获取新闻，你的 iPhone 会直接联系你关注的来源：新闻网站的 Feed 和文章网页；通过“官方 API”添加的来源会访问 DEV、Hacker News、Bluesky 的公开接口，或你选择的 Mastodon 服务器；私有 Feed 会访问你填写的订阅地址。文章里的图片在你打开文章时从出版方的服务器加载。添加来源时，Tidings 会检查你提到的网站或账号。</p>
 <p>这些网站和服务会收到任何网站都能从访客那里收到的信息：你的 IP 地址、请求的地址、时间、App 名称（<code>Tidings/1.0</code>），以及它们之前设置的 Cookie（图片和私有 Feed 的请求不带 Cookie）。Tidings 下载哪些文章部分取决于你的兴趣，因此网站可能从被请求的页面推测出一些信息。各网站如何处理收到的信息，适用它们自己的隐私政策。</p>
 <p>“打开原文”会在 Safari 的 App 内浏览器中显示文章，Tidings 看不到你在其中的操作。文章里的链接和“打开网站”会在你的浏览器中打开。“设置”→“关于”中的“隐私政策”和“支持”会在 Safari 的 App 内浏览器中打开本站页面，本站托管在 GitHub Pages 上。</p>
+
+<h2>你存下的文章</h2>
+<p>在“文章”里，你可以粘贴网页的链接，也可以在 Safari 或别的 App 里把网页分享到 Tidings。Tidings 从网页里读出文章，保存在你的 iPhone 上，直到你删除它。</p>
+<ul>
+<li><b>粘贴的链接，或从 Safari 以外的 App 分享的链接。</b>你的 iPhone 向网页所在的网站请求这个页面，网站收到的信息和上文所说任何网站从访客那里收到的一样。如果链接只是转到另一个地址（例如短链接），Tidings 会跟随到那个地址。这些请求不登录任何网站，也不带任何账号或密钥。分享后没能读出的链接会留在“文章”里并写明原因；如果只是当时连不上网站，下次打开 Tidings 时会再试一次。</li>
+<li><b>从 Safari 分享的页面。</b>Safari 把你正在看的页面交给 Tidings，Tidings 直接读这一份，不再联系网站。这一份读不出时，Tidings 只保留链接并请你再分享一次，不会自己去请求这个页面。这可能是你登录或订阅后才看得到的页面，所以按私有来源对待：除非你为这篇文章打开“把文字发送给你的 AI 服务”，它的文字不会发送给 Claude 或 OpenAI 兼容服务器。</li>
+<li><b>X 和 Reddit 的链接。</b>对于你粘贴或分享的链接，Tidings 不向 X（x.com、twitter.com）或 Reddit（reddit.com、redd.it）请求页面，别的链接转到这两个网站时也一样。它会说明原因，并提供“在 Safari 中打开”。从 Safari 分享的 Reddit 页面和其他页面一样，读的是 Safari 交来的那一份；“文章”不读取 X 上的帖子。</li>
+</ul>
+<p>存下的文章里的图片，在你打开文章时从图片所在的服务器加载。在存下的文章里查词，按下文“摘要、排序和单词帮助”处理。分享到 Tidings 时不使用你的任何密钥，也不调用任何 AI 服务。</p>
+<p>“导出到 Books”在你的 iPhone 上把一篇存下的文章做成一本书（EPUB 文件），交给你在分享面板里选择的 App，通常是 Apple Books。为了把图片放进书里，你的 iPhone 会从图片所在的服务器下载它们；这些请求可能带上这些服务器之前设置的 Cookie。</p>
+
+<h2>X 来源</h2>
+<p>X 只能通过 X 的官方 API 成为来源，而且要用你自己向 X 申请的权限。在你把自己的 X API 凭据粘贴到“设置”→“来源”→“添加来源”→“官方 API 与订阅 Feed”→“X”，并在那里同意 X 的按量计费之前，Tidings 不会向 X API 发送任何请求。</p>
+<p>之后，你的 iPhone 向 X API（<code>api.x.com</code>）请求你添加为来源的列表、账号、书签或主页时间线里的帖子，以及帖子作者的名字，每次请求带上你的 Bearer Token 或登录令牌，不带 Cookie。X 会收到这些请求和你的 IP 地址，并按读取的帖子向你的 X 开发者账号计费；Tidings 在你的 iPhone 上统计用量，到你设定的每月预算就停止。只有书签和主页需要“用 X 登录”，它在系统窗口里打开 X 自己的登录页面：密码是你直接输给 X 的，Tidings 看不到。开发者收不到其中任何内容。X 的条款和隐私政策适用。</p>
+<p>X 来源的帖子按私有内容对待：只有你在该来源的设置里允许后，它的文字才会发送给 Claude 或 OpenAI 兼容服务器。“断开 X”会从你的 iPhone 上删除凭据，并请 X 取消这次登录。</p>
 
 <h2>摘要、排序和单词帮助</h2>
 <p>你可以在“设置”→“摘要与排序”中选择处理方式。</p>
@@ -124,11 +163,11 @@
 <li>你点的单词和它所在的句子，用来解释这个词；</li>
 <li>你的英语水平和摘要语言。</li>
 </ul>
-<p>选择 Claude 时，请求会用你自己的 API 密钥发送给 Anthropic。选择 OpenAI 兼容接口时，请求会发送到你填写的服务器地址（默认是 OpenAI，也可以是其他服务商或你自己的电脑），保存了密钥时会一并发送。开发者收不到其中任何内容。该服务自己的条款和隐私政策适用，它可能会为这些请求向你收费。私有 Feed 或已登录的 Mastodon 账号的文字，只有在你于该来源的设置中打开“把文字发送给你的 AI 服务”后才会发送。你的观察名单、屏蔽词、阅读记录、生词和来源列表不会发送。服务无法回答时，Tidings 会改用基础方式。要停止发送，选择设备端 AI 或基础方式，或在私有来源的设置中关闭这个开关；“移除密钥”会从 iPhone 上删除你的密钥。</p>
+<p>选择 Claude 时，请求会用你自己的 API 密钥发送给 Anthropic。选择 OpenAI 兼容接口时，请求会发送到你填写的服务器地址（默认是 OpenAI，也可以是其他服务商或你自己的电脑），保存了密钥时会一并发送。开发者收不到其中任何内容。该服务自己的条款和隐私政策适用，它可能会为这些请求向你收费。私有 Feed、已登录的 Mastodon 账号或 X 来源的文字，只有在你于该来源的设置中打开“把文字发送给你的 AI 服务”后才会发送；从 Safari 分享的页面，只有你为那篇文章打开这个开关后才会发送。你的观察名单、屏蔽词、阅读记录、生词和来源列表不会发送。服务无法回答时，Tidings 会改用基础方式。要停止发送，选择设备端 AI 或基础方式，或在私有来源的设置或存下的文章中关闭这个开关；“移除密钥”会从 iPhone 上删除你的密钥。</p>
 <p>事件的打分和摘要在 Tidings 打开并刷新时进行，也可能在 iPhone 充电时于后台进行。单词的解释和挑选在你阅读时进行。</p>
 
 <h2>翻译、发音和词典</h2>
-<p>阅读器中的“显示译文”，以及“设置”→“语言”→“其他语言”中的“翻译”，使用你 iPhone 上 Apple 的翻译框架；第一次使用“显示译文”时，iOS 可能会提示下载语言。单词朗读使用 iPhone 自带的语音。音标和词典释义来自 App 内置的词典，“查询”会打开 iPhone 自带的词典。这些功能都不会把你的文字发送给开发者。</p>
+<p>“设置”→“语言”→“其他语言”中的“翻译”，使用你 iPhone 上 Apple 的翻译框架，只用已经下载到 iPhone 上的语言。单词朗读使用 iPhone 自带的语音。音标和词典释义来自 App 内置的词典，“查询”会打开 iPhone 自带的词典。这些功能都不会把你的文字发送给开发者。</p>
 
 <h2>iCloud 云盘中的设置文件</h2>
 <p>如果为 Tidings 打开了 iCloud 云盘，Tidings 会在 iCloud 云盘 › Tidings 中放一个设置文件 <code>Tidings Settings.json</code>，方便你在 Mac 上修改设置。第一次时，Tidings 会放一个起始文件，内含你的“摘要与排序”设置（例如处理方式、模型和服务器地址）和两个空的 API 密钥字段；之后每次打开时读取这个文件。文件由 Apple 保存在你自己的 iCloud 账户中，适用 Apple 的 iCloud 条款，开发者无法访问。</p>
@@ -136,7 +175,7 @@
 <p>除了这个文件，Tidings 1.1 不在 iCloud 中保存任何内容：你的来源、阅读记录和生词都不会同步。如果你使用 iCloud 云备份，那是另一回事，见下文。</p>
 
 <h2>分享与导出</h2>
-<p>有些内容只有在你主动发送时才会离开 iPhone：分享文章链接；“导出设置”，即包含你全部设置的文件，包括兴趣、观察名单、屏蔽词、“摘要与排序”设置和空的密钥字段（从不包含你的密钥）；“导出 OPML”，即来源的名称、地址和设置（私有来源和 API 来源不会导出）。它们会去往你选择的地方，并适用那些 App 或服务的政策。“导入设置”和“导入 OPML”只读取你选择的文件；导入的设置文件中的 API 密钥会存进你的钥匙串。</p>
+<p>有些内容只有在你主动发送时才会离开 iPhone：分享文章链接；“导出到 Books”，即用一篇存下的文章做成的书（标题、作者、网站、日期、正文、图片和地址）；“导出设置”，即包含你全部设置的文件，包括兴趣、观察名单、屏蔽词、“摘要与排序”设置和空的密钥字段（从不包含你的密钥）；“导出 OPML”，即来源的名称、地址和设置（私有来源和 API 来源不会导出）；“设置”→“高级”中的“导出性能报告”，即保存在你 iPhone 上的性能报告，以及 App 版本、iPhone 型号和 iOS 版本。它们会去往你选择的地方，并适用那些 App 或服务的政策。“导入设置”和“导入 OPML”只读取你选择的文件；导入的设置文件中的 API 密钥会存进你的钥匙串。</p>
 
 <h2>小组件</h2>
 <p>“今日阅读”和“生词复习”小组件显示 Tidings 在你 iPhone 上为它们保存的简要信息，不会联网。“生词复习”上的按钮在你的 iPhone 上更新复习进度。</p>
@@ -144,7 +183,10 @@
 <h2>保留多久，如何删除</h2>
 <ul>
 <li>文章会在“设置”→“高级”→“文章保留”设定的天数后自动删除（默认 14 天）。删除来源会同时删除它的文章和为它保存的地址或令牌。</li>
+<li>存下的文章会一直保留，直到你删除：在“文章”里左滑一篇文章。已分享但还没读出的链接，读出后会自动移除，也可以左滑删除。</li>
 <li>你可以在“生词”中删除生词，在“设置”→“摘要与排序”中用“移除密钥”删除 API 密钥。</li>
+<li>X 设置里的“断开 X”会从你的 iPhone 上删除 X 凭据和你对 X 计费的同意记录。</li>
+<li>性能报告默认在 90 天后删除，也不会进入备份。</li>
 <li>“设置”→“高级”→“重置所有设置”会恢复默认设置，包括兴趣、观察名单和屏蔽词；来源、阅读记录、生词和密钥会保留。</li>
 <li>从 iPhone 删除 Tidings 会删除它保存在 iPhone 上的数据。iOS 可能在删除 App 后仍保留钥匙串项目，如果你希望密钥被删除，请先移除密钥。设置文件会留在 iCloud 云盘中，直到你在那里删除它（例如在“文件” App 中）。</li>
 <li>和其他 App 一样，你 iPhone 的 iCloud 云备份或电脑备份中包含 Tidings 的数据，直到这些备份被替换或删除。你导出的文件会留在你保存或发送到的地方。</li>
