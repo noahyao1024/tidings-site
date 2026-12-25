@@ -2,7 +2,7 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tidings Brief – Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<header><img src="icon.png" alt=""><div><h1>Tidings Brief Privacy Policy</h1><p class="tagline">Last updated December 24, 2026 · Tidings Brief 1.1 for iPhone</p></div></header>
+<header><img src="icon.png" alt=""><div><h1>Tidings Brief Privacy Policy</h1><p class="tagline">Last updated December 25, 2026 · Tidings Brief 1.1 for iPhone</p></div></header>
 <p><a href="#zh" lang="zh-Hans">简体中文</a></p>
 
 <p>Tidings Brief (“Tidings”) makes a daily news brief from the sources you choose, keeps the web articles you save to read, and helps you learn English words as you read. This policy explains what happens to information in the app. It describes the version released on the App Store; pre-release test builds can differ.</p>
@@ -30,7 +30,7 @@
 <p>Like other apps, Tidings may also keep cookies and cached responses that websites send, in the same storage.</p>
 
 <h2>What websites and services receive</h2>
-<p>To get the news, your iPhone contacts the sources you follow directly: feeds and article pages on news websites; the public APIs of DEV, Hacker News and Bluesky, or the Mastodon server you choose, for sources added from Official APIs; and the subscriber address you entered for a private feed. Pictures in an article load from the publisher’s servers when you open it. When you add a source, Tidings checks the website or account you named.</p>
+<p>To get the news, your iPhone contacts the sources you follow directly: feeds and article pages on news websites; the public APIs of DEV, Hacker News and Bluesky, or the Mastodon server you choose, for sources added from Social Sites and Subscriptions; and the subscriber address you entered for a private feed. Pictures in an article load from the publisher’s servers when you open it. When you add a source, Tidings checks the website or account you named.</p>
 <p>These websites and services receive what any website receives from a visitor: your IP address, the address requested, the time, the app’s name (<code>Tidings/1.0</code>), and cookies they set earlier (pictures and private feeds are requested without cookies). Which articles Tidings downloads depends partly on your interests, so a website could infer something from which of its pages are requested. Each website’s own privacy policy applies.</p>
 <p>Open Original shows the article in Safari’s in-app browser, and Tidings can’t see what you do there. Links inside articles and Open Website open in your web browser. Privacy Policy and Support in Settings → About open these pages, which are hosted on GitHub Pages, in Safari’s in-app browser.</p>
 
@@ -45,14 +45,14 @@
 <p>Export to Books makes a book (an EPUB file) of one saved article on your iPhone and hands it to the app you pick in the share sheet, usually Apple Books. To put the pictures in the book, your iPhone downloads them from the servers that host them; these requests can carry cookies those servers set earlier.</p>
 
 <h2>X sources</h2>
-<p>X can be a source only through X’s official API, with access that you get from X yourself. Tidings makes no request to the X API until you have pasted your own X API credentials in Settings → Sources → Add Source → Official APIs and Subscription Feeds → X and agreed there to X’s pay-per-use billing.</p>
+<p>X can be a source only through X’s official API, with access that you get from X yourself. Tidings makes no request to the X API until you have pasted your own X API credentials in Settings → Sources → Add Source → Social Sites and Subscriptions → X and agreed there to X’s pay-per-use billing.</p>
 <p>After that, your iPhone asks the X API (<code>api.x.com</code>) for the posts in the lists, accounts, Bookmarks or Home timeline you added as sources and for the names of their authors, sending your bearer token or sign-in token with each request and no cookies. X receives those requests and your IP address, and bills the posts read to your X developer account; Tidings counts them on your iPhone and stops at the monthly budget you set. Sign in with X, which only Bookmarks and Home need, opens X’s own sign-in page in a system window: you type your password to X, and Tidings never sees it. The developer receives none of this. X’s terms and privacy policy apply.</p>
 <p>Posts from X sources are treated as private: their text is sent to Claude or an OpenAI-compatible server only if you allow it in that source’s settings. Disconnect X removes your credentials from your iPhone and asks X to cancel the sign-in.</p>
 
 <h2>Summaries, ranking and help with words</h2>
 <p>You choose how this works in Settings → Summaries &amp; Ranking.</p>
 <p><b>On-Device AI</b>, the default where Apple Intelligence is available, uses Apple’s on-device model to rate stories against your interests, write one-sentence summaries, explain the words you tap and pick words to learn. What it reads is processed on your iPhone. When you describe the sources you want under Add Source, that description is also read on your iPhone; it is never sent to a remote AI service.</p>
-<p><b>Basic</b> matches keywords, uses each article’s opening sentence and explains words with the dictionary built into the app, all on your iPhone.</p>
+<p><b>No AI</b> matches keywords, uses each article’s opening sentence and explains words with the dictionary built into the app, all on your iPhone.</p>
 <p><b>Claude (Your API Key)</b> and <b>OpenAI-Compatible (Your API Key)</b> are optional. Only if you choose one does Tidings send the following, from your iPhone directly to that service:</p>
 <ul>
 <li>your interests (up to 1,500 characters) and the titles and opening sentences of stories, to rate them against your interests;</li>
@@ -61,7 +61,7 @@
 <li>a word you tap and the sentence it is in, to explain it;</li>
 <li>your English level and the language for summaries.</li>
 </ul>
-<p>With Claude, the requests go to Anthropic with your own API key. With OpenAI-compatible, they go to the server address you enter (OpenAI’s by default, another provider, or a computer of your own), with your key if you saved one. The developer receives none of it. That service’s own terms and privacy policy apply, and it may charge you for the requests. Text from a private feed, a signed-in Mastodon account or an X source is sent only if you turn on Send text to your AI service in that source’s settings, and text from a page you shared from Safari only if you turn it on for that article. Your watchlist, muted words, reading history, saved words and list of sources aren’t sent. If the service can’t answer, Tidings uses Basic instead. To stop sending text, choose On-Device AI or Basic, or turn the setting off for a private source or a saved article; Remove Key deletes your key from the iPhone.</p>
+<p>With Claude, the requests go to Anthropic with your own API key. With OpenAI-compatible, they go to the server address you enter (OpenAI’s by default, another provider, or a computer of your own), with your key if you saved one. The developer receives none of it. That service’s own terms and privacy policy apply, and it may charge you for the requests. Text from a private feed, a signed-in Mastodon account or an X source is sent only if you turn on Send text to your AI service in that source’s settings, and text from a page you shared from Safari only if you turn it on for that article. Your watchlist, muted words, reading history, saved words and list of sources aren’t sent. If the service can’t answer, Tidings does the same as with No AI. To stop sending text, choose On-Device AI or No AI, or turn the setting off for a private source or a saved article; Remove Key deletes your key from the iPhone.</p>
 <p>Stories are rated and summarised when Tidings refreshes while it is open, and may also be in the background while your iPhone is charging. Words are explained and picked when you read.</p>
 
 <h2>Translation, pronunciation and dictionaries</h2>
@@ -105,7 +105,7 @@
 
 <section id="zh" lang="zh-Hans">
 <h1>Tidings Brief 隐私政策</h1>
-<p class="tagline">最后更新：2026 年 12 月 24 日 · 适用于 iPhone 版 Tidings Brief 1.1</p>
+<p class="tagline">最后更新：2026 年 12 月 25 日 · 适用于 iPhone 版 Tidings Brief 1.1</p>
 
 <p>Tidings Brief（下称“Tidings”）用你选择的来源编排每日新闻简报，保存你存下来要读的网页文章，并在阅读时帮你学习英语单词。本政策说明 App 中的信息如何处理，说的是在 App Store 发布的版本；发布前的测试版本可能有所不同。</p>
 
@@ -120,8 +120,8 @@
 <p>Tidings 在 iPhone 上自己的存储空间里保存以下内容，只有 App、它的小组件和分享扩展使用：</p>
 <ul>
 <li>你关注的来源，以及从中下载的文章（文字、图片地址和图注，使用翻译时还有译文）；</li>
-<li>你的兴趣、观察名单、屏蔽词和其他设置；</li>
-<li>你的每日简报、阅读记录（每天的阅读时间和读完的篇数）、阅读速度，以及哪些事件已读；</li>
+<li>你的兴趣、特别关注、屏蔽词和其他设置；</li>
+<li>你的每日简报、阅读记录（每天的阅读时间和读完的篇数）、阅读速度，以及哪些新闻已读；</li>
 <li>你的生词，连同它所在的句子和文章、释义和复习时间；</li>
 <li>你通过链接或分享存下的文章（地址、标题、作者、网站、正文、图片地址和日期）、每篇读到的位置，以及已经分享、还没读出的链接；</li>
 <li>X 来源的记录：你同意 X 计费的时间、Tidings 统计的本月已计费帖子数和费用，以及帖子作者的名字（默认 30 天没用到就删除）；</li>
@@ -132,7 +132,7 @@
 <p>和其他 App 一样，Tidings 也可能在同一存储空间里保留网站发送的 Cookie 和缓存。</p>
 
 <h2>网站和服务会收到什么</h2>
-<p>为了获取新闻，你的 iPhone 会直接联系你关注的来源：新闻网站的 Feed 和文章网页；通过“官方 API”添加的来源会访问 DEV、Hacker News、Bluesky 的公开接口，或你选择的 Mastodon 服务器；私有 Feed 会访问你填写的订阅地址。文章里的图片在你打开文章时从出版方的服务器加载。添加来源时，Tidings 会检查你提到的网站或账号。</p>
+<p>为了获取新闻，你的 iPhone 会直接联系你关注的来源：新闻网站的 Feed 和文章网页；从“社交平台与付费订阅”添加的来源会访问 DEV、Hacker News、Bluesky 的公开接口，或你选择的 Mastodon 服务器；私有 Feed 会访问你填写的订阅地址。文章里的图片在你打开文章时从出版方的服务器加载。添加来源时，Tidings 会检查你提到的网站或账号。</p>
 <p>这些网站和服务会收到任何网站都能从访客那里收到的信息：你的 IP 地址、请求的地址、时间、App 名称（<code>Tidings/1.0</code>），以及它们之前设置的 Cookie（图片和私有 Feed 的请求不带 Cookie）。Tidings 下载哪些文章部分取决于你的兴趣，因此网站可能从被请求的页面推测出一些信息。各网站如何处理收到的信息，适用它们自己的隐私政策。</p>
 <p>“打开原文”会在 Safari 的 App 内浏览器中显示文章，Tidings 看不到你在其中的操作。文章里的链接和“打开网站”会在你的浏览器中打开。“设置”→“关于”中的“隐私政策”和“支持”会在 Safari 的 App 内浏览器中打开本站页面，本站托管在 GitHub Pages 上。</p>
 
@@ -147,24 +147,24 @@
 <p>“导出到 Books”在你的 iPhone 上把一篇存下的文章做成一本书（EPUB 文件），交给你在分享面板里选择的 App，通常是 Apple Books。为了把图片放进书里，你的 iPhone 会从图片所在的服务器下载它们；这些请求可能带上这些服务器之前设置的 Cookie。</p>
 
 <h2>X 来源</h2>
-<p>X 只能通过 X 的官方 API 成为来源，而且要用你自己向 X 申请的权限。在你把自己的 X API 凭据粘贴到“设置”→“来源”→“添加来源”→“官方 API 与订阅 Feed”→“X”，并在那里同意 X 的按量计费之前，Tidings 不会向 X API 发送任何请求。</p>
+<p>X 只能通过 X 的官方 API 成为来源，而且要用你自己向 X 申请的权限。在你把自己的 X API 凭据粘贴到“设置”→“来源”→“添加来源”→“社交平台与付费订阅”→“X”，并在那里同意 X 的按量计费之前，Tidings 不会向 X API 发送任何请求。</p>
 <p>之后，你的 iPhone 向 X API（<code>api.x.com</code>）请求你添加为来源的列表、账号、书签或主页时间线里的帖子，以及帖子作者的名字，每次请求带上你的 Bearer Token 或登录令牌，不带 Cookie。X 会收到这些请求和你的 IP 地址，并按读取的帖子向你的 X 开发者账号计费；Tidings 在你的 iPhone 上统计用量，到你设定的每月预算就停止。只有书签和主页需要“用 X 登录”，它在系统窗口里打开 X 自己的登录页面：密码是你直接输给 X 的，Tidings 看不到。开发者收不到其中任何内容。X 的条款和隐私政策适用。</p>
 <p>X 来源的帖子按私有内容对待：只有你在该来源的设置里允许后，它的文字才会发送给 Claude 或 OpenAI 兼容服务器。“断开 X”会从你的 iPhone 上删除凭据，并请 X 取消这次登录。</p>
 
 <h2>摘要、排序和单词帮助</h2>
 <p>你可以在“设置”→“摘要与排序”中选择处理方式。</p>
-<p><b>设备端 AI</b>（Apple 智能可用时的默认选项）使用 Apple 的设备端模型，按你的兴趣为事件打分、写一句话摘要、解释你点的单词并挑选值得学的词。它读到的内容在你的 iPhone 上处理。在“添加来源”中用自己的话描述想看的内容时，这段描述同样在你的 iPhone 上读取，从不发送给远程 AI 服务。</p>
-<p><b>基础</b>方式匹配关键词、使用文章开头的句子，并用 App 内置的词典解释单词，全部在你的 iPhone 上完成。</p>
+<p><b>设备端 AI</b>（Apple 智能可用时的默认选项）使用 Apple 的设备端模型，按你的兴趣给新闻打分、写一句话摘要、解释你点的单词并挑选值得学的词。它读到的内容在你的 iPhone 上处理。在“添加来源”中用自己的话描述想看的内容时，这段描述同样在你的 iPhone 上读取，从不发送给远程 AI 服务。</p>
+<p><b>不用 AI</b>：匹配关键词，用文章开头的句子当摘要，并用 App 内置的词典解释单词，全部在你的 iPhone 上完成。</p>
 <p><b>Claude（自备 API 密钥）</b>和 <b>OpenAI 兼容接口（自备 API 密钥）</b>是可选的。只有当你选择其中之一时，Tidings 才会从你的 iPhone 把以下内容直接发送给该服务：</p>
 <ul>
-<li>你的兴趣（最多 1,500 个字符）以及事件的标题和开头句子，用来按你的兴趣打分；</li>
-<li>事件的标题和文章的开头部分（默认最多 2,400 个字符），用来写摘要；</li>
+<li>你的兴趣（最多 1,500 个字符）以及新闻的标题和开头句子，用来按你的兴趣打分；</li>
+<li>新闻的标题和文章的开头部分（默认最多 2,400 个字符），用来写摘要；</li>
 <li>你打开的英文文章的开头部分，用来挑选值得学的词；</li>
 <li>你点的单词和它所在的句子，用来解释这个词；</li>
 <li>你的英语水平和摘要语言。</li>
 </ul>
-<p>选择 Claude 时，请求会用你自己的 API 密钥发送给 Anthropic。选择 OpenAI 兼容接口时，请求会发送到你填写的服务器地址（默认是 OpenAI，也可以是其他服务商或你自己的电脑），保存了密钥时会一并发送。开发者收不到其中任何内容。该服务自己的条款和隐私政策适用，它可能会为这些请求向你收费。私有 Feed、已登录的 Mastodon 账号或 X 来源的文字，只有在你于该来源的设置中打开“把文字发送给你的 AI 服务”后才会发送；从 Safari 分享的页面，只有你为那篇文章打开这个开关后才会发送。你的观察名单、屏蔽词、阅读记录、生词和来源列表不会发送。服务无法回答时，Tidings 会改用基础方式。要停止发送，选择设备端 AI 或基础方式，或在私有来源的设置或存下的文章中关闭这个开关；“移除密钥”会从 iPhone 上删除你的密钥。</p>
-<p>事件的打分和摘要在 Tidings 打开并刷新时进行，也可能在 iPhone 充电时于后台进行。单词的解释和挑选在你阅读时进行。</p>
+<p>选择 Claude 时，请求会用你自己的 API 密钥发送给 Anthropic。选择 OpenAI 兼容接口时，请求会发送到你填写的服务器地址（默认是 OpenAI，也可以是其他服务商或你自己的电脑），保存了密钥时会一并发送。开发者收不到其中任何内容。该服务自己的条款和隐私政策适用，它可能会为这些请求向你收费。私有 Feed、已登录的 Mastodon 账号或 X 来源的文字，只有在你于该来源的设置中打开“把文字发送给你的 AI 服务”后才会发送；从 Safari 分享的页面，只有你为那篇文章打开这个开关后才会发送。你的特别关注、屏蔽词、阅读记录、生词和来源列表不会发送。服务无法回答时，Tidings 会按“不用 AI”的方式处理。要停止发送，选择“设备端 AI”或“不用 AI”，或在私有来源的设置或存下的文章中关闭这个开关；“移除密钥”会从 iPhone 上删除你的密钥。</p>
+<p>新闻的打分和摘要在 Tidings 打开并刷新时进行，也可能在 iPhone 充电时于后台进行。单词的解释和挑选在你阅读时进行。</p>
 
 <h2>翻译、发音和词典</h2>
 <p>“设置”→“语言”→“其他语言”中的“翻译”，使用你 iPhone 上 Apple 的翻译框架，只用已经下载到 iPhone 上的语言。单词朗读使用 iPhone 自带的语音。音标和词典释义来自 App 内置的词典，“查询”会打开 iPhone 自带的词典。这些功能都不会把你的文字发送给开发者。</p>
@@ -175,7 +175,7 @@
 <p>除了这个文件，Tidings 1.1 不在 iCloud 中保存任何内容：你的来源、阅读记录和生词都不会同步。如果你使用 iCloud 云备份，那是另一回事，见下文。</p>
 
 <h2>分享与导出</h2>
-<p>有些内容只有在你主动发送时才会离开 iPhone：分享文章链接；“导出到 Books”，即用一篇存下的文章做成的书（标题、作者、网站、日期、正文、图片和地址）；“导出设置”，即包含你全部设置的文件，包括兴趣、观察名单、屏蔽词、“摘要与排序”设置和空的密钥字段（从不包含你的密钥）；“导出 OPML”，即来源的名称、地址和设置（私有来源和 API 来源不会导出）；“设置”→“高级”中的“导出性能报告”，即保存在你 iPhone 上的性能报告，以及 App 版本、iPhone 型号和 iOS 版本。它们会去往你选择的地方，并适用那些 App 或服务的政策。“导入设置”和“导入 OPML”只读取你选择的文件；导入的设置文件中的 API 密钥会存进你的钥匙串。</p>
+<p>有些内容只有在你主动发送时才会离开 iPhone：分享文章链接；“导出到 Books”，即用一篇存下的文章做成的书（标题、作者、网站、日期、正文、图片和地址）；“导出设置”，即包含你全部设置的文件，包括兴趣、特别关注、屏蔽词、“摘要与排序”设置和空的密钥字段（从不包含你的密钥）；“导出 OPML”，即来源的名称、地址和设置（私有来源和 API 来源不会导出）；“设置”→“高级”中的“导出性能报告”，即保存在你 iPhone 上的性能报告，以及 App 版本、iPhone 型号和 iOS 版本。它们会去往你选择的地方，并适用那些 App 或服务的政策。“导入设置”和“导入 OPML”只读取你选择的文件；导入的设置文件中的 API 密钥会存进你的钥匙串。</p>
 
 <h2>小组件</h2>
 <p>“今日阅读”和“生词复习”小组件显示 Tidings 在你 iPhone 上为它们保存的简要信息，不会联网。“生词复习”上的按钮在你的 iPhone 上更新复习进度。</p>
@@ -187,7 +187,7 @@
 <li>你可以在“生词”中删除生词，在“设置”→“摘要与排序”中用“移除密钥”删除 API 密钥。</li>
 <li>X 设置里的“断开 X”会从你的 iPhone 上删除 X 凭据和你对 X 计费的同意记录。</li>
 <li>性能报告默认在 90 天后删除，也不会进入备份。</li>
-<li>“设置”→“高级”→“重置所有设置”会恢复默认设置，包括兴趣、观察名单和屏蔽词；来源、阅读记录、生词和密钥会保留。</li>
+<li>“设置”→“高级”→“重置所有设置”会恢复默认设置，包括兴趣、特别关注和屏蔽词；来源、阅读记录、生词和密钥会保留。</li>
 <li>从 iPhone 删除 Tidings 会删除它保存在 iPhone 上的数据。iOS 可能在删除 App 后仍保留钥匙串项目，如果你希望密钥被删除，请先移除密钥。设置文件会留在 iCloud 云盘中，直到你在那里删除它（例如在“文件” App 中）。</li>
 <li>和其他 App 一样，你 iPhone 的 iCloud 云备份或电脑备份中包含 Tidings 的数据，直到这些备份被替换或删除。你导出的文件会留在你保存或发送到的地方。</li>
 </ul>
