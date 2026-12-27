@@ -32,7 +32,7 @@
 <li><b>Claude (Your API Key)</b>: paste your Anthropic API key, tap Save Key and choose a model. Anthropic bills your account.</li>
 <li><b>OpenAI-Compatible (Your API Key)</b>: enter the server’s address, such as <code>https://api.openai.com/v1</code>, OpenRouter, or Ollama or LM Studio on your Mac (<code>http://192.168.1.20:11434/v1</code>), save a key if the server needs one, and choose one of its models. Thinking Off is the fastest. The first time Tidings reaches a server on your own network, iOS asks for permission to use the local network.</li>
 </ul>
-<p>With Claude or an OpenAI-compatible server, the text Tidings works on goes from your iPhone to that service with your key; the <a href="privacy.html">Privacy Policy</a> lists exactly what. Text from a private source stays on your iPhone unless you turn on Send text to your AI service in that source’s settings. If the service can’t answer, Tidings does the same as with No AI.</p>
+<p>When you choose Claude or an OpenAI-compatible server, Tidings asks for your permission first; tap Allow to use it. The text Tidings works on then goes from your iPhone to that service with your key; the <a href="privacy.html">Privacy Policy</a> lists exactly what. Text from a private source stays on your iPhone unless you turn on Send text to your AI service in that source’s settings. If the service can’t answer, Tidings does the same as with No AI.</p>
 <p>Tidings rates and summarises a limited number of stories per refresh, so new summaries can take a few refreshes to fill in. Background refreshes during the day only download news; rating and summaries happen when you open the app, or in the background while your iPhone is charging.</p>
 
 <h2>Learning English</h2>
@@ -49,7 +49,7 @@
 <p><b>Links to X and Reddit.</b> Tidings doesn’t fetch pages from X or Reddit itself. Tap Open in Safari, then on the page that opens tap Share and pick Tidings: the post is saved like any other page shared from Safari, and a thread on X becomes one article. Close the page and the article opens.</p>
 
 <h2>The settings file on your Mac</h2>
-<p>With iCloud Drive on for Tidings, Tidings keeps <code>Tidings Settings.json</code> in iCloud Drive › Tidings. Edit it on your Mac, for example to set Claude or an OpenAI-compatible server. Tidings reads it each time it opens or comes back to the screen, and Settings → Advanced → Settings File → Read Now reads it at once. An API key in <code>claudeAPIKey</code> or <code>openAIAPIKey</code> is saved to the iPhone’s Keychain; the file itself still holds it, so delete the key from the file afterwards if you’d rather not keep it in iCloud Drive. If the file has a mistake, Settings → Advanced → Settings File names the setting and nothing changes. If you deleted the file, tap Create Settings File.</p>
+<p>With iCloud Drive on for Tidings, Tidings keeps <code>Tidings Settings.json</code> in iCloud Drive › Tidings. Edit it on your Mac, for example to set Claude or an OpenAI-compatible server; Tidings asks you once on the iPhone before it uses a service set there. Tidings reads it each time it opens or comes back to the screen, and Settings → Advanced → Settings File → Read Now reads it at once. An API key in <code>claudeAPIKey</code> or <code>openAIAPIKey</code> is saved to the iPhone’s Keychain; the file itself still holds it, so delete the key from the file afterwards if you’d rather not keep it in iCloud Drive. If the file has a mistake, Settings → Advanced → Settings File names the setting and nothing changes. If you deleted the file, tap Create Settings File.</p>
 
 <h2>Reading time and progress</h2>
 <p>Reading time counts only while Tidings is open, the article is on screen, and you’ve scrolled or touched it recently (60 seconds by default), so leaving an article open doesn’t add minutes. With Learn my reading speed on (Settings → Daily Reading → Reading Speed), each finished article adjusts the time estimates a little.</p>
@@ -102,7 +102,7 @@
 <li><b>Claude（自备 API 密钥）</b>：粘贴你的 Anthropic API 密钥，点“保存密钥”，再选择模型。费用由 Anthropic 向你的账户收取。</li>
 <li><b>OpenAI 兼容接口（自备 API 密钥）</b>：填写服务器地址，例如 <code>https://api.openai.com/v1</code>、OpenRouter，或你 Mac 上的 Ollama、LM Studio（<code>http://192.168.1.20:11434/v1</code>）；服务器需要时保存密钥，再从它的模型中选一个。“思考”选“关闭”最快。Tidings 第一次连接你所在网络中的服务器时，iOS 会请求使用本地网络的权限。</li>
 </ul>
-<p>选择 Claude 或 OpenAI 兼容服务器时，Tidings 处理的文字会用你的密钥从你的 iPhone 发送给该服务，具体内容见<a href="privacy.html#zh">隐私政策</a>。私有来源的文字会留在你的 iPhone 上，除非你在该来源的设置中打开“把文字发送给你的 AI 服务”。服务无法回答时，Tidings 会按“不用 AI”的方式处理。</p>
+<p>选择 Claude 或 OpenAI 兼容服务器时，Tidings 会先征求你的同意，点“允许”才会使用。之后 Tidings 处理的文字会用你的密钥从你的 iPhone 发送给该服务，具体内容见<a href="privacy.html#zh">隐私政策</a>。私有来源的文字会留在你的 iPhone 上，除非你在该来源的设置中打开“把文字发送给你的 AI 服务”。服务无法回答时，Tidings 会按“不用 AI”的方式处理。</p>
 <p>每次刷新只给一部分新闻打分和写摘要，新的摘要可能要刷新几次才会补齐。白天的后台刷新只下载新闻；打分和摘要在你打开 App 时进行，或在 iPhone 充电时于后台进行。</p>
 
 <h2>学英语</h2>
@@ -119,7 +119,7 @@
 <p><b>X 和 Reddit 的链接</b>：Tidings 自己不向 X 或 Reddit 请求页面。点“在 Safari 中打开”，在打开的页面里点“分享”并选择 Tidings：帖子会像其他从 Safari 分享的页面一样存下来，X 上的串存成一篇文章。关掉这个页面，文章就会打开。</p>
 
 <h2>在 Mac 上改设置文件</h2>
-<p>为 Tidings 打开 iCloud 云盘后，Tidings 会在 iCloud 云盘 › Tidings 中放一个 <code>Tidings Settings.json</code>。你可以在 Mac 上编辑它，例如设置 Claude 或 OpenAI 兼容服务器。Tidings 每次打开或回到前台时读取它，“设置”→“高级”→“设置文件”→“立即读取”会马上读取。写在 <code>claudeAPIKey</code> 或 <code>openAIAPIKey</code> 里的 API 密钥会存进 iPhone 的钥匙串；文件里仍保留着它，如果你不想把它留在 iCloud 云盘中，之后可以从文件里删掉。文件有错误时，“设置”→“高级”→“设置文件”会指出是哪个设置，整份文件都不会生效，原来的设置保持不变。如果你删除了文件，点“创建设置文件”即可重新创建。</p>
+<p>为 Tidings 打开 iCloud 云盘后，Tidings 会在 iCloud 云盘 › Tidings 中放一个 <code>Tidings Settings.json</code>。你可以在 Mac 上编辑它，例如设置 Claude 或 OpenAI 兼容服务器；使用文件里设置的服务之前，Tidings 会在 iPhone 上问你一次。Tidings 每次打开或回到前台时读取它，“设置”→“高级”→“设置文件”→“立即读取”会马上读取。写在 <code>claudeAPIKey</code> 或 <code>openAIAPIKey</code> 里的 API 密钥会存进 iPhone 的钥匙串；文件里仍保留着它，如果你不想把它留在 iCloud 云盘中，之后可以从文件里删掉。文件有错误时，“设置”→“高级”→“设置文件”会指出是哪个设置，整份文件都不会生效，原来的设置保持不变。如果你删除了文件，点“创建设置文件”即可重新创建。</p>
 
 <h2>阅读时间与进度</h2>
 <p>只有在 Tidings 打开、文章显示在屏幕上，并且你最近（默认 60 秒内）滚动或触碰过时，才计入阅读时间，所以只把文章开着不会增加分钟数。打开“按我的实际速度调整”（“设置”→“每日阅读”→“阅读速度”）后，每读完一篇，时间估计都会稍作调整。</p>

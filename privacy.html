@@ -2,13 +2,13 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tidings Brief – Privacy Policy</title><link rel="stylesheet" href="style.css"></head>
 <body>
-<header><img src="icon.png" alt=""><div><h1>Tidings Brief Privacy Policy</h1><p class="tagline">Last updated December 26, 2026 · Tidings Brief 1.1 for iPhone</p></div></header>
+<header><img src="icon.png" alt=""><div><h1>Tidings Brief Privacy Policy</h1><p class="tagline">Last updated December 28, 2026 · Tidings Brief 1.1 for iPhone</p></div></header>
 <p><a href="#zh" lang="zh-Hans">简体中文</a></p>
 
 <p>Tidings Brief (“Tidings”) makes a daily news brief from the sources you choose, keeps the web articles you save to read, and helps you learn English words as you read. This policy explains what happens to information in the app. It describes the version released on the App Store; pre-release test builds can differ.</p>
 
 <h2>The short version</h2>
-<p>Tidings has no account, no server of its own, and no analytics, advertising or tracking. The developer doesn’t collect your personal data. Your sources, interests, reading history, saved articles and saved words are stored on your iPhone, and your iPhone gets feeds, articles and the pages you save directly from the websites and services they come from. Only if you choose Claude or an OpenAI-compatible server for summaries and ranking does Tidings send article text, your interests and the words you look up, from your iPhone to the service you set up.</p>
+<p>Tidings has no account, no server of its own, and no analytics, advertising or tracking. The developer doesn’t collect your personal data. Your sources, interests, reading history, saved articles and saved words are stored on your iPhone, and your iPhone gets feeds, articles and the pages you save directly from the websites and services they come from. Only if you choose Claude or an OpenAI-compatible server for summaries and ranking, and tap Allow when Tidings asks, does it send article text, your interests and the words you look up, from your iPhone to the service you set up.</p>
 
 <h2>What the developer collects</h2>
 <p>Nothing. Tidings doesn’t send your interests, reading history, saved words, settings or anything you type to the developer, and the app contains no analytics, crash-reporting, advertising or tracking software from other companies. We don’t sell or share your information, because we never receive it.</p>
@@ -53,7 +53,7 @@
 <p>You choose how this works in Settings → Summaries &amp; Ranking.</p>
 <p><b>On-Device AI</b>, the default where Apple Intelligence is available, uses Apple’s on-device model to rate stories against your interests, write one-sentence summaries, explain the words you tap and pick words to learn. What it reads is processed on your iPhone. When you describe the sources you want under Add Source, that description is also read on your iPhone; it is never sent to a remote AI service.</p>
 <p><b>No AI</b> matches keywords, uses each article’s opening sentence and explains words with the dictionary built into the app, all on your iPhone.</p>
-<p><b>Claude (Your API Key)</b> and <b>OpenAI-Compatible (Your API Key)</b> are optional. Only if you choose one does Tidings send the following, from your iPhone directly to that service:</p>
+<p><b>Claude (Your API Key)</b> and <b>OpenAI-Compatible (Your API Key)</b> are optional. When you choose one, Tidings asks for your permission first, saying what is sent and to whom. Only after you tap Allow does it send the following, from your iPhone directly to that service:</p>
 <ul>
 <li>your interests (up to 1,500 characters) and the titles and opening sentences of stories, to rate them against your interests;</li>
 <li>a story’s title and the beginning of its article (up to 2,400 characters unless you change it), to summarise it;</li>
@@ -61,14 +61,14 @@
 <li>a word you tap and the sentence it is in, to explain it;</li>
 <li>your English level and the language for summaries.</li>
 </ul>
-<p>With Claude, the requests go to Anthropic with your own API key. With OpenAI-compatible, they go to the server address you enter (OpenAI’s by default, another provider, or a computer of your own), with your key if you saved one. The developer receives none of it. That service’s own terms and privacy policy apply, and it may charge you for the requests. Text from a private feed, a signed-in Mastodon account or an X source is sent only if you turn on Send text to your AI service in that source’s settings, and text from a page you shared from Safari only if you turn it on for that article. Your watchlist, muted words, reading history, saved words and list of sources aren’t sent. If the service can’t answer, Tidings does the same as with No AI. To stop sending text, choose On-Device AI or No AI, or turn the setting off for a private source or a saved article; Remove Key deletes your key from the iPhone.</p>
+<p>With Claude, the requests go to Anthropic with your own API key. With OpenAI-compatible, they go to the server address you enter (OpenAI’s by default, another provider, or a computer of your own), with your key if you saved one. The developer receives none of it. That service’s own terms and privacy policy apply, and it may charge you for the requests. Text from a private feed, a signed-in Mastodon account or an X source is sent only if you turn on Send text to your AI service in that source’s settings, and text from a page you shared from Safari only if you turn it on for that article. Your watchlist, muted words, reading history, saved words and list of sources aren’t sent. If the service can’t answer, Tidings does the same as with No AI. To stop sending text, choose On-Device AI or No AI, which also takes your permission back, or turn the setting off for a private source or a saved article; Remove Key deletes your key from the iPhone.</p>
 <p>Stories are rated and summarised when Tidings refreshes while it is open, and may also be in the background while your iPhone is charging. Words are explained and picked when you read.</p>
 
 <h2>Translation, pronunciation and dictionaries</h2>
 <p>Translate, under Settings → Languages → Other languages, uses Apple’s Translation framework on your iPhone, with the languages already downloaded to it. Words are spoken with the iPhone’s built-in voices. Pronunciations (IPA) and dictionary meanings come from dictionaries built into the app, and Look Up opens the iPhone’s own dictionary. None of these send your text to the developer.</p>
 
 <h2>The settings file in iCloud Drive</h2>
-<p>If iCloud Drive is on for Tidings, Tidings keeps a settings file, <code>Tidings Settings.json</code>, in iCloud Drive › Tidings, so that you can change settings on a Mac. The first time, Tidings puts a starter file there with your Summaries &amp; Ranking settings (such as the method, model and server address) and two empty fields for API keys, and it reads the file each time it opens. The file is stored by Apple in your own iCloud account, under Apple’s iCloud terms; the developer can’t access it.</p>
+<p>If iCloud Drive is on for Tidings, Tidings keeps a settings file, <code>Tidings Settings.json</code>, in iCloud Drive › Tidings, so that you can change settings on a Mac. The first time, Tidings puts a starter file there with your Summaries &amp; Ranking settings (such as the method, model and server address) and two empty fields for API keys, and it reads the file each time it opens. If the file sets Claude or a server you haven’t allowed on this iPhone, Tidings asks you there first, and sends nothing to it unless you tap Allow. The file is stored by Apple in your own iCloud account, under Apple’s iCloud terms; the developer can’t access it.</p>
 <p>Tidings never writes a key into the file. If you type an API key into it, Tidings saves the key in your iPhone’s Keychain, but the file, with the key in plain text, stays in iCloud Drive and on your other devices until you remove it. Files in iCloud Drive are end-to-end encrypted only if you have turned on <a href="https://support.apple.com/en-us/102651">Advanced Data Protection</a>.</p>
 <p>Apart from this file, Tidings 1.1 doesn’t store anything in iCloud: your sources, reading history and saved words aren’t synced. iCloud Backup, if you use it, is separate; see below.</p>
 
@@ -105,12 +105,12 @@
 
 <section id="zh" lang="zh-Hans">
 <h1>Tidings Brief 隐私政策</h1>
-<p class="tagline">最后更新：2026 年 12 月 26 日 · 适用于 iPhone 版 Tidings Brief 1.1</p>
+<p class="tagline">最后更新：2026 年 12 月 28 日 · 适用于 iPhone 版 Tidings Brief 1.1</p>
 
 <p>Tidings Brief（下称“Tidings”）用你选择的来源编排每日新闻简报，保存你存下来要读的网页文章，并在阅读时帮你学习英语单词。本政策说明 App 中的信息如何处理，说的是在 App Store 发布的版本；发布前的测试版本可能有所不同。</p>
 
 <h2>简而言之</h2>
-<p>Tidings 没有账号、没有自己的服务器，也没有统计、广告或追踪。开发者不收集你的个人数据。你的来源、兴趣、阅读记录、存下的文章和生词保存在你的 iPhone 上，Feed、文章和你存下的网页由你的 iPhone 直接从它们所在的网站和服务获取。只有当你为摘要与排序选择 Claude 或 OpenAI 兼容服务器时，Tidings 才会从你的 iPhone 把文章文字、你的兴趣和你查询的单词发送给你设置的服务。</p>
+<p>Tidings 没有账号、没有自己的服务器，也没有统计、广告或追踪。开发者不收集你的个人数据。你的来源、兴趣、阅读记录、存下的文章和生词保存在你的 iPhone 上，Feed、文章和你存下的网页由你的 iPhone 直接从它们所在的网站和服务获取。只有当你为摘要与排序选择 Claude 或 OpenAI 兼容服务器，并在 Tidings 询问时点了“允许”，它才会从你的 iPhone 把文章文字、你的兴趣和你查询的单词发送给你设置的服务。</p>
 
 <h2>开发者收集什么</h2>
 <p>什么都不收集。Tidings 不会把你的兴趣、阅读记录、生词、设置或你输入的任何内容发送给开发者，App 中也没有其他公司的统计、崩溃上报、广告或追踪软件。我们不会出售或共享你的信息，因为我们从未收到这些信息。</p>
@@ -155,7 +155,7 @@
 <p>你可以在“设置”→“摘要与排序”中选择处理方式。</p>
 <p><b>设备端 AI</b>（Apple 智能可用时的默认选项）使用 Apple 的设备端模型，按你的兴趣给新闻打分、写一句话摘要、解释你点的单词并挑选值得学的词。它读到的内容在你的 iPhone 上处理。在“添加来源”中用自己的话描述想看的内容时，这段描述同样在你的 iPhone 上读取，从不发送给远程 AI 服务。</p>
 <p><b>不用 AI</b>：匹配关键词，用文章开头的句子当摘要，并用 App 内置的词典解释单词，全部在你的 iPhone 上完成。</p>
-<p><b>Claude（自备 API 密钥）</b>和 <b>OpenAI 兼容接口（自备 API 密钥）</b>是可选的。只有当你选择其中之一时，Tidings 才会从你的 iPhone 把以下内容直接发送给该服务：</p>
+<p><b>Claude（自备 API 密钥）</b>和 <b>OpenAI 兼容接口（自备 API 密钥）</b>是可选的。你选择其中之一时，Tidings 会先征求你的同意，写明发送什么、发给谁。只有你点了“允许”，它才会从你的 iPhone 把以下内容直接发送给该服务：</p>
 <ul>
 <li>你的兴趣（最多 1,500 个字符）以及新闻的标题和开头句子，用来按你的兴趣打分；</li>
 <li>新闻的标题和文章的开头部分（默认最多 2,400 个字符），用来写摘要；</li>
@@ -163,14 +163,14 @@
 <li>你点的单词和它所在的句子，用来解释这个词；</li>
 <li>你的英语水平和摘要语言。</li>
 </ul>
-<p>选择 Claude 时，请求会用你自己的 API 密钥发送给 Anthropic。选择 OpenAI 兼容接口时，请求会发送到你填写的服务器地址（默认是 OpenAI，也可以是其他服务商或你自己的电脑），保存了密钥时会一并发送。开发者收不到其中任何内容。该服务自己的条款和隐私政策适用，它可能会为这些请求向你收费。私有 Feed、已登录的 Mastodon 账号或 X 来源的文字，只有在你于该来源的设置中打开“把文字发送给你的 AI 服务”后才会发送；从 Safari 分享的页面，只有你为那篇文章打开这个开关后才会发送。你的特别关注、屏蔽词、阅读记录、生词和来源列表不会发送。服务无法回答时，Tidings 会按“不用 AI”的方式处理。要停止发送，选择“设备端 AI”或“不用 AI”，或在私有来源的设置或存下的文章中关闭这个开关；“移除密钥”会从 iPhone 上删除你的密钥。</p>
+<p>选择 Claude 时，请求会用你自己的 API 密钥发送给 Anthropic。选择 OpenAI 兼容接口时，请求会发送到你填写的服务器地址（默认是 OpenAI，也可以是其他服务商或你自己的电脑），保存了密钥时会一并发送。开发者收不到其中任何内容。该服务自己的条款和隐私政策适用，它可能会为这些请求向你收费。私有 Feed、已登录的 Mastodon 账号或 X 来源的文字，只有在你于该来源的设置中打开“把文字发送给你的 AI 服务”后才会发送；从 Safari 分享的页面，只有你为那篇文章打开这个开关后才会发送。你的特别关注、屏蔽词、阅读记录、生词和来源列表不会发送。服务无法回答时，Tidings 会按“不用 AI”的方式处理。要停止发送，选择“设备端 AI”或“不用 AI”（同时收回你的同意），或在私有来源的设置或存下的文章中关闭这个开关；“移除密钥”会从 iPhone 上删除你的密钥。</p>
 <p>新闻的打分和摘要在 Tidings 打开并刷新时进行，也可能在 iPhone 充电时于后台进行。单词的解释和挑选在你阅读时进行。</p>
 
 <h2>翻译、发音和词典</h2>
 <p>“设置”→“语言”→“其他语言”中的“翻译”，使用你 iPhone 上 Apple 的翻译框架，只用已经下载到 iPhone 上的语言。单词朗读使用 iPhone 自带的语音。音标和词典释义来自 App 内置的词典，“查询”会打开 iPhone 自带的词典。这些功能都不会把你的文字发送给开发者。</p>
 
 <h2>iCloud 云盘中的设置文件</h2>
-<p>如果为 Tidings 打开了 iCloud 云盘，Tidings 会在 iCloud 云盘 › Tidings 中放一个设置文件 <code>Tidings Settings.json</code>，方便你在 Mac 上修改设置。第一次时，Tidings 会放一个起始文件，内含你的“摘要与排序”设置（例如处理方式、模型和服务器地址）和两个空的 API 密钥字段；之后每次打开时读取这个文件。文件由 Apple 保存在你自己的 iCloud 账户中，适用 Apple 的 iCloud 条款，开发者无法访问。</p>
+<p>如果为 Tidings 打开了 iCloud 云盘，Tidings 会在 iCloud 云盘 › Tidings 中放一个设置文件 <code>Tidings Settings.json</code>，方便你在 Mac 上修改设置。第一次时，Tidings 会放一个起始文件，内含你的“摘要与排序”设置（例如处理方式、模型和服务器地址）和两个空的 API 密钥字段；之后每次打开时读取这个文件。文件选了 Claude 或你还没有在这台 iPhone 上允许过的服务器时，Tidings 会先在 iPhone 上问你，点了“允许”才会向它发送内容。文件由 Apple 保存在你自己的 iCloud 账户中，适用 Apple 的 iCloud 条款，开发者无法访问。</p>
 <p>Tidings 从不往文件里写入密钥。如果你在文件中填写了 API 密钥，Tidings 会把它存进你 iPhone 的钥匙串，但这个文件（其中的密钥是明文）会一直留在 iCloud 云盘和你的其他设备上，直到你删除它。只有打开了<a href="https://support.apple.com/zh-cn/102651">高级数据保护</a>，iCloud 云盘中的文件才是端对端加密的。</p>
 <p>除了这个文件，Tidings 1.1 不在 iCloud 中保存任何内容：你的来源、阅读记录和生词都不会同步。如果你使用 iCloud 云备份，那是另一回事，见下文。</p>
 
